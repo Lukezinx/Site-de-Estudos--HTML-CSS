@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <header class="container_cabecalho">
+        <img class="imagem-perfil" src="/imagens/perfil.png" alt="imagem perfil">
+
+        <nav class="navegacao_cabecalho">
+
+            <ul class="cabecalho_itens">
+                <li class="itens-cabecalho__links"><a href="/index.html">home</a></li>
+                <li class="itens-cabecalho__links"><a href="/tipografia.html">tipografia</a></li>
+                <li class="itens-cabecalho__links"><a href="/cards.html">cards</a></li>
+                <li class="itens-cabecalho__links"><a href="/listas.html">listas</a></li>
+                <li class="itens-cabecalho__links"><a href="/formulario.html">formulário</a></li>
+                <li class="itens-cabecalho__links"><a href="/botoes.html">botões</a></li>
+                <li class="itens-cabecalho__links"><a href="/tabelas.html">tabelas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="container-principal__Formulario">
+            <h1 class="titulo-principal">My Component</h1>
+            <h2 class="titulo--sections__geral titulos">Entre em Contato</h2>
+            <div class="row_formulario">
+
+                <form class="container-form" action="">
+                    
+                    <div class="row">
+                        <div class="container_nome_emial__form">
+                            <label class="textos" for="nome">Nome</label>
+                            <input class="input-form" type="text" name="nome" id="nome" placeholder="nome completo">
+                        </div>
+    
+                        <div class="container_nome_emial__form">
+                            <label class="textos" for="email">Email</label>
+                            <input class="input-form" type="email" name="email" id="email" autocomplete="off">
+                        </div>
+                    </div>
+    
+                    <label class="textos" for="mensagem">Digite sua mensagem</label>
+                    <textarea class="input-form" name="mensagem" id="mensagem" rows="6"></textarea>
+                    <input  type="submit" value="Enviar" class="btn">
+    
+                </form> 
+
+                <address class="endereco">
+                    <p> <b> Endereço</b> 1234 Somewhere Rd. Nashville, TN 00000 United States</p>
+                    <p> <b> Telefone</b> 000-000-000</p>
+                    <p> <b> Email</b> email@server.com</p>
+                </address>
+            </div>
+
+            
+
+            <div>
+                <h2 class="titulo--sections__geral titulos paddin-quiz-h2">Quiz</h2>
+                <form action="" class="form-quiz">
+                    <label class="textos text_diferencial_quiz" for="tecnologia">Qual é sua linguagem preferida?</label>
+                    <select class="Select-quiz" name="tecnologia" id="tecnologia">
+                        <option value="null">Selecione</option>
+                        <option value="html">HTML</option>
+                        <option value="css">CSS</option>
+                        <option value="js">Javascript</option>
+                    </select>
+
+                    <label class="textos">Baixa Prioridade <input type="radio" name="prioridade" value="baixa"></label>
+                    <label class="textos">Média Prioridade <input type="radio" name="prioridade" value="media"></label>
+                    <label class="textos">Alta Prioridade <input type="radio" name="prioridade" value="alta"></label>
+
+                    <label class="textos"> <input type="checkbox" name="copy" value="true"> Envie-me uma cópia</label>
+                    <label class="textos"> <input type="checkbox" name="humano" value="true"> Sou um humano</label>
+
+                    <div class="row">
+                        <input class="reset_quiz" type="reset" value="Limpar">
+                        <input type="submit" value="Enviar" class="btn btn-stroke">
+                    </div>
+                </form>
+
+            </div>
+            
+
+        </section>
+    </main>
+    
+</body>
+</html>

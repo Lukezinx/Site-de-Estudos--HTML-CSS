@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="container_cabecalho">
+        <img class="imagem-perfil" src="/imagens/perfil.png" alt="imagem perfil">
+
+        <nav class="navegacao_cabecalho">
+
+            <ul class="cabecalho_itens">
+                <li class="itens-cabecalho__links"><a href="/index.html">home</a></li>
+                <li class="itens-cabecalho__links"><a href="/tipografia.html">tipografia</a></li>
+                <li class="itens-cabecalho__links"><a href="/cards.html">cards</a></li>
+                <li class="itens-cabecalho__links"><a href="/listas.html">listas</a></li>
+                <li class="itens-cabecalho__links"><a href="/formulario.html">formulário</a></li>
+                <li class="itens-cabecalho__links"><a href="/botoes.html">botões</a></li>
+                <li class="itens-cabecalho__links"><a href="/tabelas.html">tabelas</a></li>
+            </ul>
+        </nav>
+    </header> 
+
+    <main class="container">
+        <section class="container-principal__Lista">
+
+            <h1 class="titulo-principal">My Component</h1>
+            
+            <div class="Container-conteudos">
+                <h2 class="titulo--sections__geral titulos">Listas</h2>
+                <p class=" textos">Cards são elementos usados para agrupar informações como imagens (opcional), título e descrição.
+                Normalmente são links para outras páginas dentro da mesma aplicação ou site</p>
+            </div>
+
+            <div class="row_listas">
+               
+                <div class="container-listas">
+                    <h3 class="titulos titulo_itens__lista ">Não Ordenada</h3>
+
+                    <ul class="textos listas_itens">
+                        <li>Item 1</li>
+                        <li>Item 2</li>
+                        <li>Item 3</li>
+                    </ul>
+                </div>
+
+
+                <div class="container-listas">
+                    <h3 class="titulos titulo_itens__lista">Ordenadas</h3>
+
+                    <ol class="textos listas_itens">
+                        <li>Item 1</li>
+                        <li>Item 2</li>
+                        <li>Item 3</li>
+                    </ol>
+                </div>
+
+
+                <div class="container-listas">
+                    <h3 class="titulos titulo_itens__lista">Alternates</h3>
+
+                    <ul class="textos listas_itens">
+                        <li class="alternates">Item 1</li>
+                        <li class="alternates">Item 2</li>
+                        <li class="alternates">Item 3</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="row_listas">
+               
+                <div class="container-listas">
+                    <h3 class="titulos titulo_itens__lista ">Não Ordenada</h3>
+
+                    <ul class=" textos diferencial_lista_2">
+                        <li>Item 1</li>
+                        <li>Item 2
+                            <ul class="padding-ul__itens">
+                                <li>Item 2.1</li>
+                                <li>Item 2.2
+                                     <ul class="padding-ul__itens">
+                                        <li>Item 2.1</li>
+                                        <li>Item 2.2</li>
+                                    </ul>
+                                </li>
+                                <li>Item 2.3</li>
+                            </ul>
+                        </li>
+                        <li>Item 3</li>
+                    </ul>
+                </div>
+
+
+                <div class="container-listas">
+                    <h3 class="titulos titulo_itens__lista">Ordenadas</h3>
+
+                    <ol class="textos diferencial_lista_2">
+                        <li>Item 1</li>
+                        <li>Item 2
+                            <ol class="padding-ul__itens">
+                                <li>Item 2.1</li>
+                                <li> Item 2.2
+                                    <ol class="padding-ul__itens">
+                                        <li>Item 2.2.1</li>
+                                        <li> Item 2.2.2</li>
+                                        <li>Item 2.2.3</li>
+                                    </ol>
+                                </li>
+                                <li>Item 2.3</li>
+                            </ol>
+                        </li>
+                        <li>Item 3</li>
+                    </ol>
+                </div>
+
+
+                <div class="container-listas">
+                    <h3 class="titulos titulo_itens__lista">Ambas</h3>
+
+                    <ul class="textos diferencial_lista_2">
+                        <li>Item 1</li>
+                        <li>Item 2
+                            <ol class="diferente_ol__ambas">
+                                <li class="ol_emoji">Item 2.2.1</li>
+                                <li class="ol_emoji"> Item 2.2.2</li>
+                                <li class="ol_emoji">Item 2.2.3</li>
+                            </ol>
+                        </li>
+                        <li>Item 3</li>
+                    </ul>
+                </div>
+            </div>
+
+
+
+            
+        </section>
+    </main>
+</body>
+</html>
